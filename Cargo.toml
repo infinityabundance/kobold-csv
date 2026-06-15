@@ -1,0 +1,15 @@
+[package]
+name = "kobold-csv"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+license = "Apache-2.0"
+repository = "https://github.com/infinityabundance/kobold-csv"
+homepage = "https://github.com/infinityabundance/kobold-csv"
+description = "Forensic CSV/delimited evidence export+parse for COBOL record migration: raw-byte custody, copybook/record hashes, field findings, round-trip proof, control totals. Clean-room; independent of GnuCOBOL/libcob."
+keywords = ["cobol", "csv", "migration", "forensic", "kobold"]
+categories = ["encoding", "parsing"]
+readme = "README.md"
+
+[lints.rust]
+unsafe_code = "forbid"
